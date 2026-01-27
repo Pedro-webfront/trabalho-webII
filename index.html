@@ -1,66 +1,164 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Academia Academicus</title>
-    <link rel="stylesheet" href="./css/home.css">
+    <title>Esporte+ | O Início da Sua Mudança</title>
+    
+    <link rel="stylesheet" href="css/style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
-    <header>
-        <img src="/media/gym-logo2.png" class="meu-logo" alt="logo da academia">
-        <div>Treinos</div>
-        <div>Loja</div>
-        <div>Personal</div>
-        <div>Academias</div> 
-        
-        <div id="botao-loguin">
-        <a href="http://">Cadastre-se/</a>
-        <a href="">entrar</a>
-    </div>
-    
+
+    <header class="cabecalho-principal">
+        <div class="container interface-cabecalho">
+            <a href="#" class="marca-logo">
+                <img src="media/gym-logo2.png" alt="Logo Esporte+" class="imagem-logo">
+                <span class="texto-marca">Esporte<span class="destaque-cor">+.</span></span>
+            </a>
+            
+            <button id="botao-menu-mobile" aria-label="Abrir menu" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <nav id="menu-navegacao" class="navegacao-principal">
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#modalidades">Modalidades</a></li>
+                    <li><a href="#galeria">Galeria</a></li>
+                    <li><a href="#contato" class="botao-destaque-nav">Fale Conosco</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <div id="Depoimentos">
-        <h1>Depoimentos</h1>
-        <div>
-            <h2>Carlos</h2>
-            <p>"Academia completa, com diversas modalidades e um excelente atendimento."</p>
+    <main>
+        <section id="inicio" class="secao-banner-principal">
+            <div class="container conteudo-banner">
+                <div class="texto-banner">
+                    <h1>Sua melhor versão começa agora!</h1>
+                    <p>Treinos personalizados e acompanhamento profissional. Praticar esporte ficou muito mais fácil.</p>
+                    <div class="botoes-acao">
+                        <a href="#contato" class="botao botao-primario">Começar Agora</a>
+                        <a href="#modalidades" class="botao botao-secundario">Ver Modalidades</a>
+                    </div>
+                </div>
+                <figure class="imagem-banner">
+                    <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?q=80&w=800&auto=format&fit=crop" alt="Pessoas treinando na academia">
+                    <figcaption>Foco, disciplina e resultados reais.</figcaption>
+                </figure>
+            </div>
+        </section>
 
-            <h2>Pedro</h2>
-            <p>"Ótima estrutura e professores qualificados. Superou minhas expectativas!"</p>
+        <section id="modalidades" class="container espacamento-secao">
+            <div class="titulo-secao">
+                <h2>Nossas Modalidades</h2>
+                <p>Escolha a atividade ideal para seus objetivos.</p>
+            </div>
 
-            <h2>João</h2>
-            <p>"Ambiente muito bom e equipamentos de qualidade. Estou muito satisfeito!"</p>
-            <h2>Maria</h2>
+            <div class="grade-modalidades">
+                <article class="cartao-informativo">
+                    <img src="https://images.unsplash.com/photo-1574680096141-1cddd32e04ca?auto=format&fit=crop&w=500&q=80" alt="Halteres de musculação">
+                    <div class="conteudo-cartao">
+                        <h3>Musculação</h3>
+                        <p>Fortalecimento muscular, aumento da densidade óssea e metabolismo acelerado.</p>
+                    </div>
+                </article>
 
-            <p>"A melhor academia! Os treinos são excelentes e os personais super atenciosos."</p>
-            <h2>Ana</h2>
+                <article class="cartao-informativo">
+                    <img src="https://images.unsplash.com/photo-1552674605-4695231af347?auto=format&fit=crop&w=500&q=80" alt="Pessoa correndo na rua">
+                    <div class="conteudo-cartao">
+                        <h3>Corrida</h3>
+                        <p>Melhore seu condicionamento cardiovascular e alivie o estresse do dia a dia.</p>
+                    </div>
+                </article>
 
-            <p>"Resultados incríveis em pouco tempo. Recomendo a todos!"</p>
-            <h2>Marcos</h2>
+                <article class="cartao-informativo">
+                    <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=500&q=80" alt="Aula de Crossfit">
+                    <div class="conteudo-cartao">
+                        <h3>Funcional</h3>
+                        <p>Movimentos naturais do corpo para ganhar agilidade, equilíbrio e força.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="fundo-claro espacamento-secao">
+            <div class="container layout-duas-colunas">
+                <article class="coluna-conteudo">
+                    <h2>Por que escolher a Esporte+?</h2>
+                    <p>Nossa metodologia foca na constância e saúde a longo prazo. Oferecemos um ambiente acolhedor onde você pode evoluir no seu próprio ritmo.</p>
+                    <p>Não dependa apenas da motivação. Crie disciplina com nossos planos guiados e transforme sua rotina.</p>
+                </article>
+                <aside class="coluna-lateral">
+                    <div class="caixa-destaque">
+                        <h4>Dica do Treinador</h4>
+                        <p>A regularidade vence a intensidade. Comece devagar, mas não pare. Hidrate-se sempre!</p>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <section id="galeria" class="container espacamento-secao">
+            <div class="titulo-secao">
+                <h2>Galeria</h2>
+            </div>
+            <div class="grade-galeria">
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1599058945522-28d584b6f0ff?auto=format&fit=crop&w=600&q=80" alt="Mulher treinando força">
+                    <figcaption>Treino de Força</figcaption>
+                </figure>
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=600&q=80" alt="Yoga ao ar livre">
+                    <figcaption>Conexão Mente-Corpo</figcaption>
+                </figure>
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=600&q=80" alt="Academia equipada">
+                    <figcaption>Estrutura Completa</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section id="contato" class="container espacamento-secao">
+            <div class="area-formulario">
+                <h2>Entre em Contato</h2>
+                <p>Preencha o formulário ou envie uma mensagem direta no WhatsApp.</p>
+
+                <form id="formulario-contato" novalidate>
+                    <div class="grupo-formulario">
+                        <label for="campo-nome">Nome Completo</label>
+                        <input type="text" id="campo-nome" name="nome" required minlength="3" placeholder="Seu nome">
+                    </div>
+
+                    <div class="grupo-formulario">
+                        <label for="campo-email">E-mail</label>
+                        <input type="email" id="campo-email" name="email" required placeholder="seu@email.com">
+                    </div>
+
+                    <div class="grupo-formulario">
+                        <label for="campo-mensagem">Mensagem</label>
+                        <textarea id="campo-mensagem" name="mensagem" rows="4" required minlength="10" placeholder="Olá, gostaria de saber mais sobre..."></textarea>
+                    </div>
+
+                    <div class="acoes-formulario">
+                        <button type="submit" class="botao botao-primario">Enviar E-mail</button>
+                        <button type="button" id="botao-whatsapp" class="botao botao-whatsapp">
+                            <i class="fab fa-whatsapp"></i> Enviar no WhatsApp
+                        </button>
+                    </div>
+                    <div id="feedback-formulario" aria-live="polite"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape-site">
+        <div class="container">
+            <p>&copy; 2025 Esporte+. Todos os direitos reservados.</p>
         </div>
-    </div>
-    
-    <div>
-        <div>Destaques do mes</div>
-        <div>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio, at!</p>
-        </div>
-        <div>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio, at!</p>
-        </div>
-        <div>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio, at!</p>
-        </div>
-    </div>
-    
+    </footer>
+
+    <script src="script.js"></script>
 </body>
-<footer id="footer">
-    <p>Sobre nos</p>
-    <p>Contato</p>
-    <p>Direitos Autorais</p>
-    <p>Mapa do site</p>
-    <p>Termos e politica</p>
-</footer>
 </html>

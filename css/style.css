@@ -1,0 +1,243 @@
+/* --- Variáveis e Reset Geral --- */
+:root {
+    --cor-primaria: #ea580c;   /* Laranja */
+    --cor-escura: #18181b;     /* Preto suave */
+    --cor-clara: #f4f4f5;      /* Cinza muito claro */
+    --cor-branca: #ffffff;
+    --cor-cinza: #71717a;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    line-height: 1.6;
+    color: var(--cor-escura);
+    background-color: var(--cor-branca);
+}
+
+img { max-width: 100%; display: block; }
+a { text-decoration: none; }
+
+/* Classe utilitária para centralizar conteúdo */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.espacamento-secao { padding: 4rem 0; }
+.fundo-claro { background-color: var(--cor-clara); }
+
+/* --- Cabeçalho (Header) Flexbox --- */
+.cabecalho-principal {
+    background: var(--cor-escura);
+    padding: 0.8rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.interface-cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Estilos da Logo */
+.marca-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.imagem-logo {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: white;
+    border: 2px solid var(--cor-primaria);
+}
+
+.texto-marca {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--cor-branca);
+}
+.destaque-cor { color: var(--cor-primaria); }
+
+/* Navegação Principal */
+.navegacao-principal ul {
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+    align-items: center;
+}
+
+.navegacao-principal a {
+    color: #e4e4e7;
+    transition: color 0.3s;
+    font-weight: 500;
+}
+.navegacao-principal a:hover { color: var(--cor-primaria); }
+
+.botao-destaque-nav {
+    background: var(--cor-primaria);
+    color: white !important;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+}
+.botao-destaque-nav:hover { background: #c2410c; }
+
+/* Botão Mobile (Invisível no Desktop) */
+#botao-menu-mobile {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* --- Banner Principal (Hero Section) --- */
+.secao-banner-principal {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1600');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 5rem 0;
+}
+
+.conteudo-banner {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+}
+
+.texto-banner { flex: 1; min-width: 300px; }
+.texto-banner h1 { font-size: 3rem; line-height: 1.2; margin-bottom: 1rem; }
+.botoes-acao { display: flex; gap: 1rem; margin-top: 2rem; }
+
+.imagem-banner { flex: 1; min-width: 300px; }
+.imagem-banner img { border-radius: 12px; border: 3px solid var(--cor-primaria); }
+.imagem-banner figcaption { text-align: center; font-size: 0.8rem; margin-top: 0.5rem; opacity: 0.8; }
+
+/* --- Grid de Cards (Modalidades) --- */
+.grade-modalidades {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.cartao-informativo {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+    border: 1px solid #eee;
+}
+.cartao-informativo:hover { transform: translateY(-5px); border-color: var(--cor-primaria); }
+
+.conteudo-cartao { padding: 1.5rem; }
+.conteudo-cartao h3 { color: var(--cor-primaria); margin-bottom: 0.5rem; }
+
+/* --- Layout Responsivo (Duas Colunas / Column Drop) --- */
+.layout-duas-colunas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3rem;
+}
+.coluna-conteudo { flex: 2; min-width: 300px; }
+.coluna-lateral { flex: 1; min-width: 250px; }
+
+.caixa-destaque {
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    border-left: 4px solid var(--cor-primaria);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* --- Galeria Grid --- */
+.grade-galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+}
+.grade-galeria img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 6px;
+    transition: opacity 0.3s;
+}
+.grade-galeria figure:hover img { opacity: 0.8; }
+
+/* --- Formulário e Botões --- */
+.area-formulario { max-width: 600px; margin: 0 auto; }
+.grupo-formulario { margin-bottom: 1.2rem; }
+label { display: block; margin-bottom: 0.5rem; font-weight: 600; }
+
+input, textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-family: inherit;
+}
+input:focus, textarea:focus {
+    outline: 2px solid var(--cor-primaria);
+    border-color: transparent;
+}
+
+.botao {
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    display: inline-block;
+    text-align: center;
+}
+.botao-primario { background: var(--cor-primaria); color: white; }
+.botao-secundario { background: transparent; border: 1px solid white; color: white; }
+.botao-whatsapp { background: #25D366; color: white; margin-left: 10px; }
+
+#feedback-formulario { margin-top: 1rem; font-weight: bold; }
+.rodape-site { text-align: center; padding: 2rem; color: var(--cor-cinza); font-size: 0.9rem; }
+
+/* --- Responsividade (Media Queries) --- */
+@media (max-width: 768px) {
+    #botao-menu-mobile { display: block; }
+    
+    /* Menu Lateral (Off Canvas) */
+    .navegacao-principal {
+        position: fixed;
+        top: 70px;
+        right: -100%;
+        width: 80%;
+        height: 100vh;
+        background: var(--cor-escura);
+        padding: 2rem;
+        transition: right 0.3s ease;
+        box-shadow: -5px 0 15px rgba(0,0,0,0.3);
+    }
+    
+    /* Classe adicionada via JS para abrir o menu */
+    .navegacao-principal.aberto { right: 0; }
+    
+    .navegacao-principal ul {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .texto-banner h1 { font-size: 2rem; }
+    .botoes-acao { flex-direction: column; }
+    .botao-whatsapp { margin-left: 0; margin-top: 10px; width: 100%; }
+}
